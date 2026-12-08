@@ -1,0 +1,4 @@
+Experiment 01: Basic Linux Commands
+
+Practical task:
+Install and verify GCC, then practise common Linux commands for listing files, checking the current user and directory, creating and removing folders and files, editing and viewing files, copying and moving files, process listing, and searching text.

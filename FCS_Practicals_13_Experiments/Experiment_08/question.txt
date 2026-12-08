@@ -1,0 +1,4 @@
+Experiment 08: Linux File Management (CLI)
+
+Practical task:
+Use touch, echo, find, grep, head, tail, wc, chmod, and help commands to create, search, inspect, and manage files from the terminal.

@@ -1,0 +1,4 @@
+Experiment 13: System Performance Monitoring
+
+Practical task:
+Monitor CPU, memory, processes, and disk activity with top, htop, vmstat, iostat, free, and ps. Install htop and sysstat only if they are not already available.

@@ -1,0 +1,4 @@
+Experiment 06: Linux Memory Management
+
+Practical task:
+Use free and vmstat to observe memory, then write a C program that allocates memory dynamically with malloc(), checks the program break with sbrk(), stores values, and releases memory with free().

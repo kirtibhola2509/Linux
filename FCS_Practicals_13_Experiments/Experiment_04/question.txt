@@ -1,0 +1,4 @@
+Experiment 04: Basic and User Status Commands
+
+Practical task:
+Use Linux commands to view the current user, user and group IDs, logged-in sessions, terminal, command history, system details, uptime, memory, date, and calendar.

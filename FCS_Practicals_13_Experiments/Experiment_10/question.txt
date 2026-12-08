@@ -1,0 +1,4 @@
+Experiment 10: Cloud Computing Models
+
+Practical task:
+Review IaaS, PaaS, and SaaS, compare common cloud deployment models, and explore example Google Cloud and web API commands. Cloud commands may create resources or incur charges; review them before running.

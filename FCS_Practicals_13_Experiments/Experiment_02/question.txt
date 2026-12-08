@@ -1,0 +1,4 @@
+Experiment 02: Execution of Program and Time Stamping
+
+Practical task:
+Compile and run a basic C program with GCC, inspect file access, modification, and change timestamps with stat, practise changing access and modification times with touch, and use a Makefile to automate compilation.

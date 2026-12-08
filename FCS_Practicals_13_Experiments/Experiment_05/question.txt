@@ -1,0 +1,4 @@
+Experiment 05: Process Creation: fork, exec, wait
+
+Practical task:
+Write and run a C program that creates a child process with fork(), displays process IDs, replaces the child process with ls using execlp(), and makes the parent wait for the child.

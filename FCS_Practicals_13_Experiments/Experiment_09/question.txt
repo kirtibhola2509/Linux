@@ -1,0 +1,4 @@
+Experiment 09: GitHub: Local and Remote Repositories
+
+Practical task:
+Connect a local Git repository to a GitHub remote, push local commits, pull remote changes, clone a repository, and inspect remote settings. Replace the URL placeholder with your own repository URL.

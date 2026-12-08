@@ -1,0 +1,4 @@
+Experiment 03: Directory-Oriented Commands
+
+Practical task:
+Practise commands for checking the current directory, creating nested folders, navigating between folders, returning to the previous location, and removing empty directories.

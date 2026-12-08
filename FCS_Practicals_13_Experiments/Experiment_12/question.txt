@@ -1,0 +1,4 @@
+Experiment 12: Virtualization
+
+Practical task:
+Check hardware virtualization support and review VirtualBox commands for creating, configuring, starting, and listing a virtual machine. These example commands create a virtual disk and VM; review names and storage needs before running.

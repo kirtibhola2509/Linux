@@ -1,0 +1,4 @@
+Experiment 07: Git Fundamentals
+
+Practical task:
+Create a local Git repository, set an author identity, check its status, stage and commit a README file, and view the commit history.
